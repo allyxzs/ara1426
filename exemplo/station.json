@@ -1,0 +1,10 @@
+{
+  "crew": 6,
+  "days": 30,
+  "exercise_min_per_day": 110,
+  "supplies": {
+    "water_l": 900,
+    "food_kg": 420,
+    "o2_kg": 260
+  }
+}
